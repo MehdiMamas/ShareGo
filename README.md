@@ -6,7 +6,9 @@ Send a password, code, or note to one other device on the same Wi-Fi. Encrypted 
 
 <h1 align="center">ShareGo</h1>
 
-<p align="center"><a href="https://scorecard.dev/viewer/?uri=github.com/MehdiMamas/ShareGo"><img src="https://api.scorecard.dev/projects/github.com/MehdiMamas/ShareGo/badge" alt="OpenSSF Scorecard"></a></p>
+<p align="center"><a href="https://scorecard.dev/viewer/?uri=github.com/MehdiMamas/ShareGo"><img src="https://api.scorecard.dev/projects/github.com/MehdiMamas/ShareGo/badge" alt="OpenSSF Scorecard"></a>
+<a href="https://codecov.io/gh/MehdiMamas/ShareGo"><img src="https://codecov.io/gh/MehdiMamas/ShareGo/graph/badge.svg" alt="codecov"></a>
+<a href="https://www.bestpractices.dev/projects/17253"><img src="https://www.bestpractices.dev/projects/17253/badge" alt="OpenSSF Best Practices"></a></p>
 
 <p align="center">
   <a href="https://github.com/MehdiMamas/ShareGo/releases/latest"><strong>Download the latest release</strong></a><br>
