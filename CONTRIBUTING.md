@@ -11,3 +11,5 @@ flutter test
 ```
 
 Look for issues labelled [good first issue](https://github.com/MehdiMamas/ShareGo/labels/good%20first%20issue). Report vulnerabilities privately; see [SECURITY.md](SECURITY.md).
+
+New functionality must come with automated tests in the test suite.
