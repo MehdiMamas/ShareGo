@@ -19,11 +19,11 @@ jobs:
       actions: read
       security-events: write
       contents: read
-    uses: "google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@87a33814e525266e92b7ecaa23a9743ee5a702b8" # v2.7.1
+    uses: "google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@d3c1414ded37de590f207572e37a7d180f1d0ef7" # v2.7.1
   scan-pr:
     if: ${{ github.event_name == 'pull_request' }}
     permissions:
       actions: read
       security-events: write
       contents: read
-    uses: "google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml@87a33814e525266e92b7ecaa23a9743ee5a702b8" # v2.7.1
+    uses: "google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml@d3c1414ded37de590f207572e37a7d180f1d0ef7" # v2.7.1
